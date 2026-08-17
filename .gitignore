@@ -1,0 +1,11 @@
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.iso
+.env
+*.pem
+*.key
+logs/
+temp/

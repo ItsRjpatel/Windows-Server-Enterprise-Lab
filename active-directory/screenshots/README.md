@@ -1,7 +1,4 @@
-# Expected Evidence: Active Directory
+# Active-directory Screenshots
 
-Expected evidence to be captured from the lab environment:
-- AD DS role installation
-- Server Manager showing AD DS
-- Domain Controller configuration
-- Active Directory Users and Computers (ADUC) showing manual user creation
+## Evidence Required
+Screenshot should be captured from the actual lab environment to demonstrate the configurations documented in this section. No fake images are used.

@@ -1,6 +1,4 @@
-# Expected Evidence: DNS
+# Dns Screenshots
 
-Expected evidence to be captured from the lab environment:
-- DNS Manager console
-- Forward Lookup Zone configuration
-- A and CNAME records
+## Evidence Required
+Screenshot should be captured from the actual lab environment to demonstrate the configurations documented in this section. No fake images are used.

@@ -1,6 +1,4 @@
-# Expected Evidence: IIS
+# Iis Screenshots
 
-Expected evidence to be captured from the lab environment:
-- IIS Manager console
-- Default Web Site running
-- Basic configuration of a local test site
+## Evidence Required
+Screenshot should be captured from the actual lab environment to demonstrate the configurations documented in this section. No fake images are used.

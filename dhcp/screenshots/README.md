@@ -1,6 +1,4 @@
-# Expected Evidence: DHCP
+# Dhcp Screenshots
 
-Expected evidence to be captured from the lab environment:
-- DHCP console
-- IPv4 Scope configuration
-- IP Address Leases
+## Evidence Required
+Screenshot should be captured from the actual lab environment to demonstrate the configurations documented in this section. No fake images are used.

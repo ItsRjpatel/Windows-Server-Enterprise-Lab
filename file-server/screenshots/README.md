@@ -1,7 +1,4 @@
-# Expected Evidence: File Server & Permissions
+# File-server Screenshots
 
-Expected evidence to be captured from the lab environment:
-- File and Storage Services console
-- NTFS Permissions (Advanced Security Settings)
-- Share Permissions configuration
-- Evidence of permission inheritance blocking/testing
+## Evidence Required
+Screenshot should be captured from the actual lab environment to demonstrate the configurations documented in this section. No fake images are used.
